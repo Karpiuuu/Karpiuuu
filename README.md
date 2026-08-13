@@ -1,7 +1,4 @@
 ### **<h1 align="center">Hi, I'm Michał! 👋</h1>**
-
-<img src="bg-img.png" alt="background"/>
-
 ### **<h3 align="center">👨 About Me</h3>**
 <hr/>
 
